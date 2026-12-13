@@ -1,7 +1,12 @@
+import { EmiCalculator } from './components/EmiCalculator'
+
 function App() {
   return (
     <main className="page">
-      <h1>Loan EMI Calculator</h1>
+      <EmiCalculator />
+      <p className="note">
+        EMI is calculated on a reducing balance with monthly compounding. Figures are indicative.
+      </p>
     </main>
   )
 }
